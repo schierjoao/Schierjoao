@@ -1,6 +1,6 @@
 # 👨‍💻 Joao schier
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor FullStack | Desenvolvedor Web`**
 
  Me chamo Joao Pedro Schier, tenho 26 anos. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Ulbra.
 
